@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Información General del Nuevo Colaborador
+  </title>
+
+  <!-- FLATPICKR -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+  >
+
+  <!-- ESTILOS -->
+  <link
+    rel="stylesheet"
+    href="css/styles.css"
+  >
+
+  <!-- CONFETI -->
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js">
+  </script>
+
+  <!-- CALENDARIOS -->
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/flatpickr">
+  </script>
+
+  <script
+    defer
+    src="https://npmcdn.com/flatpickr/dist/l10n/es.js">
+  </script>
+
+  <!-- MÓDULOS -->
+  <script defer src="js/locations.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/api.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+
+
+<body>
+
+  <!-- =====================================================
+       MÓDULO 01
+       CONFETI
+       ===================================================== -->
+
+  <canvas id="confetti-canvas"></canvas>
+
+
+  <!-- =====================================================
+       NOTIFICACIÓN
+       ===================================================== -->
+
+  <div
+    id="toast-notification"
+    role="status"
+    aria-live="polite"
+  >
+    ✅ Formulario enviado exitosamente
+  </div>
+
+
+  <!-- =====================================================
+       MÓDULO 02
+       BIENVENIDA
+       ===================================================== -->
+
+  <div id="intro-overlay">
+
+    <div
+      class="decoration-container"
+      aria-hidden="true"
+    >
+
+      <!-- SERPENTINAS -->
+
+      <div class="streamer s1"></div>
+      <div class="streamer s2"></div>
+      <div class="streamer s3"></div>
+      <div class="streamer s4"></div>
+
+
+      <!-- GLOBOS -->
+
+      <div class="balloon b1 red">
+        <div class="balloon-shine"></div>
+      </div>
+
+      <div class="balloon b2 yellow">
+        <div class="balloon-shine"></div>
+      </div>
+
+      <div class="balloon b3 red">
+        <div class="balloon-shine"></div>
+      </div>
+
+      <div class="balloon b4 yellow">
+        <div class="balloon-shine"></div>
+      </div>
+
+      <div class="balloon b5 red">
+        <div class="balloon-shine"></div>
+      </div>
+
+    </div>
+
+
+    <!-- CONTENIDO CENTRAL -->
+
+    <div class="intro-content">
+
+      <img
+        src="assets/elementos_web_pozuelomarca_1.jpg"
+        alt="Pozuelo"
+        class="intro-logo"
+      >
+
+      <h1 class="intro-text">
+        ¡Te damos la bienvenida al
+        <br>
+
+        <span>
+          equipo Muuucha Galleta!
+        </span>
+      </h1>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       MÓDULO 03
+       FORMULARIO PRINCIPAL
+       ===================================================== -->
+
+  <main
+    class="container"
+    id="mainContainer"
+  >
+
+
+    <!-- ===================================================
+         ENCABEZADO
+         TALENTUM ELIMINADO
+         =================================================== -->
+
+    <header class="header">
+
+      <!-- LOGO POZUELO -->
+
+      <img
+        src="assets/elementos_web_pozuelomarca_1.jpg"
+        alt="Pozuelo"
+        class="logo"
+      >
+
+
+      <!-- TÍTULO -->
+
+      <div class="title-box">
+
+        <h1>
+          Compañía de Galletas Pozuelo DCR, SA.
+        </h1>
+
+        <h2>
+          Información General Del Nuevo Colaborador
+        </h2>
+
+      </div>
+
+
+      <!-- CÓDIGO -->
+
+      <div class="header-right">
+
+        <div class="code-box">
+          F-1808
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <p class="subtitle">
+      La siguiente información es confidencial.
+      El colaborador(a) debe completarla a fin de tener
+      su principal información en nuestros registros.
+    </p>
+
+    <hr>
+
+
+    <!-- ===================================================
+         FORMULARIO
+         =================================================== -->
+
+    <form
+      id="formularioColaborador"
+      novalidate
+    >
+
+
+      <!-- =================================================
+           DATOS PERSONALES
+           ================================================= -->
+
+      <div class="section-title">
+        Datos Personales
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Primer Apellido *
+          </label>
+
+          <input
+            name="Apellido1"
+            required
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Segundo Apellido
+          </label>
+
+          <input
+            name="Apellido2"
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Nombre *
+          </label>
+
+          <input
+            name="Nombre"
+            required
+          >
+
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Género
+          </label>
+
+          <select name="Genero">
+
+            <option>
+              Femenino
+            </option>
+
+            <option>
+              Masculino
+            </option>
+
+            <option>
+              No Aplica
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Estado Civil
+          </label>
+
+          <select
+            name="EstadoCivil"
+            id="estadoCivil"
+          >
+
+            <option>Soltero</option>
+            <option>Casado</option>
+            <option>Divorciado</option>
+            <option>Viudo</option>
+            <option>Separado</option>
+            <option>Unión Libre</option>
+            <option>Religioso</option>
+            <option>No aplica</option>
+            <option>No definido</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Grupo Sanguíneo
+          </label>
+
+          <select name="GrupoSanguineo">
+
+            <option>A+</option>
+            <option>A-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>No estoy seguro(a)</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+
+      <!-- IDENTIFICACIÓN -->
+
+      <div class="row bg-gray">
+
+        <div class="col">
+
+          <label>
+            Tipo ID
+          </label>
+
+          <select
+            id="tipoId"
+            name="TipoIdentificacion"
+          >
+
+            <option value="Cedula">
+              Cédula
+            </option>
+
+            <option value="Dimex">
+              Residencia / Dimex
+            </option>
+
+            <option value="Pasaporte">
+              Pasaporte
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label id="lblNumId">
+            Número de Cédula
+          </label>
+
+          <input
+            name="Cedula"
+            id="inputNumId"
+            required
+            maxlength="9"
+          >
+
+          <span
+            id="errorCedula"
+            class="error-msg"
+          >
+            ⚠️ La cédula debe tener 9 dígitos
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div
+          class="col hidden"
+          id="divSeguroSocial"
+        >
+
+          <label>
+            Número de Seguro Social
+          </label>
+
+          <input
+            name="NumeroDeSeguroSocial"
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Fecha Nacimiento
+          </label>
+
+          <input
+            id="fechaNacimiento"
+            name="FechaNacimiento"
+            placeholder="Seleccione la fecha..."
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           CONTACTO
+           ================================================= -->
+
+      <div class="section-title">
+        Información de Contacto
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Teléfono Casa
+          </label>
+
+          <input
+            name="TelefonoCasa"
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Número de Celular *
+          </label>
+
+          <input
+            name="TelefonoCelular"
+            required
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Email *
+          </label>
+
+          <input
+            type="email"
+            name="Email"
+            id="email"
+            required
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Confirmar Email *
+          </label>
+
+          <input
+            type="email"
+            id="confirmEmail"
+            required
+            placeholder="Repita su email"
+          >
+
+          <span
+            id="errorEmail"
+            class="error-msg"
+          >
+            ⚠️ Los correos no coinciden
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Posición a la que ingresa
+          </label>
+
+          <input
+            name="PuestoAlQueIngresa"
+            placeholder="Ingrese nombre de la posición ..."
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           NACIMIENTO
+           ================================================= -->
+
+      <div class="section-title">
+        Indique su Lugar de Nacimiento
+      </div>
+
+      <div
+        id="nacimientoLocation"
+        class="location-block"
+      ></div>
+
+
+      <!-- =================================================
+           RESIDENCIA
+           ================================================= -->
+
+      <div class="section-title">
+        Indique su Lugar de Residencia Actual
+      </div>
+
+      <div
+        id="residenciaLocation"
+        class="location-block"
+      ></div>
+
+
+      <div class="row">
+
+        <div class="col-full">
+
+          <label>
+            Especifique Dirección
+          </label>
+
+          <textarea
+            name="EspecifiqueDireccion"
+            rows="2"
+          ></textarea>
+
+        </div>
+
+      </div>
+
+
+      <div class="row bg-gray">
+
+        <div class="col">
+
+          <label>
+            ¿Posee Casa Propia?
+          </label>
+
+          <select
+            id="casaPropia"
+            name="PoseeCasaPropia"
+          >
+
+            <option value="Si">
+              Sí
+            </option>
+
+            <option value="No">
+              No
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Tipo de casa
+          </label>
+
+          <select
+            id="tipoCasa"
+            name="TipoDeCasa"
+          ></select>
+
+        </div>
+
+      </div>
+
+
+      <hr class="divider">
+
+
+      <!-- =================================================
+           INFORMACIÓN GENERAL
+           ================================================= -->
+
+      <div class="section-title">
+        Información General
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Estatura
+          </label>
+
+          <div class="estatura-box">
+
+            <input
+              type="number"
+              name="estaturaM"
+              class="input-mini"
+              min="0"
+              max="3"
+              placeholder="1"
+            >
+
+            <span>
+              m
+            </span>
+
+            <input
+              type="number"
+              name="estaturaCm"
+              class="input-mini"
+              min="0"
+              max="99"
+              placeholder="75"
+            >
+
+            <span>
+              cm
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Peso (kg)
+          </label>
+
+          <input
+            type="number"
+            name="PesoCandidato"
+            step="0.1"
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- DEPORTE -->
+
+      <div class="row bg-gray">
+
+        <div class="col">
+
+          <label>
+            ¿Practica Deporte?
+          </label>
+
+          <select
+            id="practicaDeporte"
+            name="PracticaDeporte"
+          >
+
+            <option value="No">
+              No
+            </option>
+
+            <option value="Si">
+              Sí
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divCualDeporte"
+        >
+
+          <label>
+            ¿Cuál deporte?
+          </label>
+
+          <select
+            id="listaDeportes"
+            name="Deporte"
+          >
+
+            <option value="">
+              Seleccione...
+            </option>
+
+            <option>Fútbol</option>
+            <option>Baloncesto</option>
+            <option>Natación</option>
+            <option>Atletismo</option>
+            <option>Ciclismo</option>
+            <option>Gimnasio/Pesas</option>
+            <option>Spinning</option>
+
+            <option value="Otro">
+              Otro
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divEspecificarDeporte"
+        >
+
+          <label>
+            Especifique Deporte
+          </label>
+
+          <input id="especificarDeporte">
+
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Pasatiempos
+          </label>
+
+          <input name="Pasatiempos">
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Otras actividades
+          </label>
+
+          <input name="OtrasActividades">
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           UNIFORMES
+           ================================================= -->
+
+      <div class="section-title">
+        Medidas (Uniformes)
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Talla de Camisa
+          </label>
+
+          <select name="TallaCamisa">
+
+            <option>XXXS</option>
+            <option>XXS</option>
+            <option>XS</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+            <option>3XL</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Talla Pantalón
+          </label>
+
+          <select name="TallaPantalon">
+
+            <option>24</option>
+            <option>26</option>
+            <option>28</option>
+            <option>30</option>
+            <option>32</option>
+            <option>34</option>
+            <option>36</option>
+            <option>38</option>
+            <option>40</option>
+            <option>42</option>
+            <option>44</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Talla Zapato
+          </label>
+
+          <select name="TallaZapatos">
+
+            <option>35</option>
+            <option>36</option>
+            <option>37</option>
+            <option>38</option>
+            <option>39</option>
+            <option>40</option>
+            <option>41</option>
+            <option>42</option>
+            <option>43</option>
+            <option>44</option>
+            <option>45</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+
+      <hr class="divider">
+
+
+      <!-- =================================================
+           COMPOSICIÓN FAMILIAR
+           ================================================= -->
+
+      <div class="section-title">
+        Composición Familiar
+      </div>
+
+
+      <div class="table-responsive">
+
+        <table class="fam-table">
+
+          <thead>
+
+            <tr>
+              <th>Nombre Completo</th>
+              <th>Parentesco</th>
+              <th>Número de Cédula</th>
+              <th>Fecha Nac.</th>
+              <th>Estado Civil</th>
+              <th>Género</th>
+              <th>Teléfono</th>
+              <th></th>
+            </tr>
+
+          </thead>
+
+          <tbody id="tablaFamilia"></tbody>
+
+        </table>
+
+      </div>
+
+
+      <button
+        type="button"
+        class="btn-add"
+        id="btnAddFamilia"
+      >
+        + Agregar Familiar
+      </button>
+
+
+      <hr class="divider">
+
+
+      <!-- =================================================
+           FORMACIÓN ACADÉMICA
+           ================================================= -->
+
+      <div class="section-title">
+        Formación Académica
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Último Nivel Académico
+          </label>
+
+          <select name="UltimoNivelAcademico">
+
+            <option>Primaria</option>
+            <option>Secundaria</option>
+            <option>Técnico</option>
+            <option>Bachiller</option>
+            <option>Licenciatura</option>
+            <option>Master</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Título Obtenido
+          </label>
+
+          <input name="TituloObtenido">
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Nombre de Institución
+          </label>
+
+          <input name="NombreInstitucion">
+
+        </div>
+
+      </div>
+
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            ¿Estudia Actualmente?
+          </label>
+
+          <select
+            name="EstudiaActualmente"
+            id="estudiaActualmente"
+          >
+
+            <option value="No">
+              No
+            </option>
+
+            <option value="Si">
+              Sí
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divEspecializacion"
+        >
+
+          <label>
+            Especialización
+          </label>
+
+          <select name="Especializacion">
+
+            <option>Vocacional</option>
+            <option>Técnico</option>
+            <option>Universitaria</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+
+      <!-- COLEGIO PROFESIONAL -->
+
+      <div class="row bg-gray">
+
+        <div class="col">
+
+          <label>
+            ¿Inscrito al colegio profesional?
+          </label>
+
+          <select
+            id="colegioProf"
+            name="InscritoColegioProfesionales"
+          >
+
+            <option value="No">
+              No
+            </option>
+
+            <option value="Si">
+              Sí
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divNumAfiliacion"
+        >
+
+          <label>
+            Número de Afiliación
+          </label>
+
+          <input name="NumeroAfiliacion">
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divVencAfiliacion"
+        >
+
+          <label>
+            Vencimiento Afiliación
+          </label>
+
+          <input
+            type="date"
+            name="VencimientoAfiliacion"
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- IDIOMA -->
+
+      <div class="row">
+
+        <div class="col">
+
+          <label>
+            Idioma
+          </label>
+
+          <select
+            id="idioma"
+            name="Idioma"
+          >
+
+            <option value="No Aplica">
+              No Aplica
+            </option>
+
+            <option>Español</option>
+            <option>Inglés</option>
+
+            <option value="Otro">
+              Otro
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div
+          class="col hidden"
+          id="divCualIdioma"
+        >
+
+          <label>
+            Especifique Idioma
+          </label>
+
+          <input id="cualIdioma">
+
+        </div>
+
+
+        <div
+          class="col"
+          id="divNivelIngles"
+        >
+
+          <label>
+            Nivel
+          </label>
+
+          <select name="NivelIdioma">
+
+            <option>A1 (Principiante)</option>
+            <option>A2 (Básico)</option>
+            <option>B1 (Intermedio)</option>
+            <option>B2 (Intermedio Alto)</option>
+            <option>C1 (Avanzado)</option>
+            <option>C2 (Experto)</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           EXPERIENCIA LABORAL
+           ================================================= -->
+
+      <div class="section-title">
+        Experiencia Laboral
+      </div>
+
+
+      <div class="table-responsive">
+
+        <table class="fam-table">
+
+          <thead>
+
+            <tr>
+              <th>Empresa/Institución</th>
+              <th>Cargo</th>
+              <th>Jefe Inmediato</th>
+              <th>Teléfono</th>
+              <th>Fecha Ingreso</th>
+              <th>Fecha Salida</th>
+              <th>Causa Retiro</th>
+              <th></th>
+            </tr>
+
+          </thead>
+
+          <tbody id="tablaExperiencia"></tbody>
+
+        </table>
+
+      </div>
+
+
+      <button
+        type="button"
+        class="btn-add"
+        id="btnAddExperiencia"
+      >
+        + Agregar Experiencia
+      </button>
+
+
+      <hr class="divider">
+
+
+      <!-- =================================================
+           DOCUMENTO IDENTIDAD
+           ================================================= -->
+
+      <div class="section-title">
+        Documento de Identidad
+      </div>
+
+
+      <p class="file-help">
+        Formatos permitidos: JPG, PNG o PDF.
+        Máximo 4 MB por archivo.
+      </p>
+
+
+      <div class="row bg-gray">
+
+        <div class="col">
+
+          <label>
+            Lado Frontal *
+          </label>
+
+          <input
+            type="file"
+            id="docFrontal"
+            accept="image/jpeg,image/png,application/pdf"
+            required
+          >
+
+        </div>
+
+
+        <div class="col">
+
+          <label>
+            Lado Trasero *
+          </label>
+
+          <input
+            type="file"
+            id="docTrasero"
+            accept="image/jpeg,image/png,application/pdf"
+            required
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           DECLARACIÓN
+           ================================================= -->
+
+      <div class="disclaimer-box">
+
+        <strong>
+          DECLARACIÓN JURADA:
+        </strong>
+
+        Al firmar este documento usted hace constar
+        que lo declarado es absolutamente cierto.
+
+      </div>
+
+
+      <!-- =================================================
+           FIRMA
+           ================================================= -->
+
+      <div class="section-title">
+        Firma del Solicitante
+      </div>
+
+
+      <div class="firma-wrap">
+
+        <span class="alert-text">
+
+          IMPORTANTE:
+          La firma debe ser lo más parecida a la
+          del documento de identidad.
+
+        </span>
+
+
+        <canvas
+          id="canvasFirma"
+          class="firma-canvas"
+          width="800"
+          height="300"
+        ></canvas>
+
+
+        <button
+          type="button"
+          class="btn-clear"
+          id="btnLimpiarFirma"
+        >
+          Borrar Firma
+        </button>
+
+
+        <div class="fecha-solicitud">
+
+          <label>
+            Fecha Solicitud:
+          </label>
+
+          <input
+            type="date"
+            id="fechaSolicitud"
+            disabled
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           MENSAJES
+           ================================================= -->
+
+      <div
+        id="formError"
+        class="form-message error hidden"
+      ></div>
+
+
+      <!-- =================================================
+           ENVÍO
+           ================================================= -->
+
+      <button
+        type="submit"
+        class="btn-enviar"
+      >
+        ENVIAR FORMULARIO
+      </button>
+
+
+    </form>
+
+  </main>
+
+</body>
+
+</html>
